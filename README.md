@@ -20,7 +20,7 @@ A centralized IPTV playlist and EPG project providing publicly accessible televi
 
 **M3U Playlist:**
 
-https://charykulyyew.github.io/IPTV-Public-Feeds/My_IPTV.m3u
+https://qevron.github.io/IPTV-Public-Feeds/My_IPTV.m3u
 
 Compatible with IPTV players supporting M3U playlists, including TiviMate.
 
@@ -28,7 +28,7 @@ Compatible with IPTV players supporting M3U playlists, including TiviMate.
 
 **XMLTV Guide:**
 
-https://charykulyyew.github.io/IPTV-Public-Feeds/guide.xml
+https://qevron.github.io/IPTV-Public-Feeds/guide.xml
 
 Initial EPG statistics:
 
