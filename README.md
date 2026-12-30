@@ -1,2 +1,2 @@
-# -IPTV-Public-Feeds
+# IPTV-Public-Feeds
 IPTV playlist and XMLTV EPG
