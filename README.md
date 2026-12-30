@@ -1,89 +1,71 @@
-# 🌍 IPTV Public Feeds
+# IPTV Public Feeds
 
-**Multi-Country IPTV Playlist & XMLTV Electronic Program Guide**
+Public IPTV playlist and EPG (Electronic Program Guide) sources for personal use with IPTV players such as TiviMate.
 
-A centralized IPTV playlist and EPG project providing publicly accessible television stream sources from multiple countries.
+## Available Feeds
 
-## 🌐 Supported Countries
+### M3U Playlist
 
-| Country | Code | Channels |
-|---|---|---:|
-| Turkmenistan | TM | 9 |
-| Türkiye | TR | 171 |
-| Uzbekistan | UZ | 9 |
-| Russia | RU | 427 |
-| **Total** | | **616** |
+The playlist contains channels grouped by country:
 
-*Channel counts reflect the initial playlist inventory and may change as sources are updated.*
+- 🇹🇲 Turkmenistan
+- 🇹🇷 Turkey
+- 🇺🇿 Uzbekistan
+- 🇷🇺 Russia
 
-## 📺 IPTV Playlist
-
-**M3U Playlist:**
+**Playlist URL:**
 
 https://qevron.github.io/IPTV-Public-Feeds/My_IPTV.m3u
 
-Compatible with IPTV players supporting M3U playlists, including TiviMate.
+### EPG Guide (XMLTV)
 
-## 📅 Electronic Program Guide (EPG)
-
-**XMLTV Guide:**
+**EPG URL:**
 
 https://qevron.github.io/IPTV-Public-Feeds/guide.xml
 
-Initial EPG statistics:
+## Supported IPTV Players
 
-- 20 XMLTV channel definitions.
-- 731 programme records.
-- Turkish and Russian programme data.
-- Channels without EPG data remain in the playlist.
+These feeds can be used with IPTV applications that support M3U playlists and XMLTV EPG, including:
 
-EPG coverage is being expanded.
+- TiviMate
+- IPTV Smarters
+- OTT Navigator
+- Kodi
+- Other compatible IPTV players
 
-## 📱 TiviMate Setup
+## Setup Instructions
 
-1. Open TiviMate.
-2. Select **Add Playlist**.
-3. Choose **M3U Playlist**.
-4. Enter the M3U URL above.
-5. Add the XMLTV URL under EPG Sources.
-6. Update the EPG.
+1. Open your IPTV player's playlist settings.
+2. Add the M3U playlist URL.
+3. Add the XMLTV EPG URL as the EPG source.
+4. Refresh the playlist and update the EPG.
 
-## 🔄 Update Policy
+## Project Structure
 
-The project is designed for ongoing maintenance and future automation.
+```text
+IPTV-Public-Feeds/
+├── My_IPTV.m3u
+├── guide.xml
+└── README.md
+```
 
-Planned capabilities:
+## Important Notes
 
-- Periodic source playlist updates.
-- Stream availability monitoring.
-- EPG provider monitoring.
-- XMLTV guide generation.
-- Automated GitHub publication.
-- Change logs and validation reports.
+- Channel availability depends on the original stream sources.
+- Some channels may be temporarily unavailable or offline.
+- EPG coverage varies by country and channel.
+- Not every channel currently has EPG data.
+- Playlist and EPG updates are currently managed manually. Automatic updates are planned for a future release.
+- This project does not host or own the original streams.
 
-**Important:** Automatic updates are planned; they should not be considered active until the update workflow has been tested and enabled.
+## Disclaimer
 
-## 🛡️ Data Integrity
+This project is intended for personal use and educational purposes. All streams and program guide data are provided by their respective third-party sources. Users are responsible for ensuring that their use complies with applicable laws and the rights of content providers.
 
-- Channels are not automatically deleted solely because a stream test fails.
-- Missing EPG data does not remove channels.
-- Existing channel identifiers are preserved whenever possible.
-- Generated files should be validated before publication.
-- Only publicly accessible or properly authorized stream sources are intended.
-
-## 🌍 Future Expansion
-
-The architecture is designed to support additional countries and regional channel sources without restructuring the project.
-
-## ⚠️ Disclaimer
-
-This repository provides links to publicly accessible stream sources and EPG metadata. It does not host or redistribute television broadcasts itself.
-
-Users are responsible for ensuring that their use of each stream complies with applicable laws and the rights of the relevant broadcasters.
-
----
+## Maintainer
 
 **Project:** IPTV Public Feeds  
+**Maintainer:** Qevron  
 **Playlist Format:** M3U  
 **EPG Format:** XMLTV  
 **Hosting:** GitHub Pages
